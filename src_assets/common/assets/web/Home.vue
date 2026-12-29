@@ -1,20 +1,8 @@
 <template>
   <Navbar></Navbar>
   <div id="content" class="container">
-    <section class="royal-golden-hero my-4" aria-label="Sunshine">
-      <div class="royal-golden-copy">
-        <p class="royal-golden-kicker">Sunshine / 1.618</p>
-        <h1>{{ $t('index.welcome') }}</h1>
-        <p>{{ $t('index.description') }}</p>
-      </div>
-      <div class="royal-golden-stage" aria-hidden="true">
-        <div class="golden-orbit golden-orbit-outer"></div>
-        <div class="golden-orbit golden-orbit-inner"></div>
-        <div class="golden-core">
-          <div class="golden-core-face"></div>
-        </div>
-      </div>
-    </section>
+    <h1 class="my-4">{{ $t('index.welcome') }}</h1>
+    <p>{{ $t('index.description') }}</p>
 
     <!-- Fatal Errors Alert -->
     <div class="alert alert-danger my-4" v-if="fancyLogs.some(x => x.level === 'Fatal')">
