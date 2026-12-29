@@ -99,6 +99,23 @@ const themeColors = {
   },
 }
 
+describe('royal gold theme', () => {
+  it('uses the royal palette and golden-ratio hero proportions', () => {
+    document.documentElement.dataset.theme = 'royal-gold'
+    document.documentElement.dataset.bsTheme = 'dark'
+
+    const hero = componentStyle(
+      '<section class="royal-golden-hero"><div class="royal-golden-copy"></div><div class="royal-golden-stage"></div></section>',
+      '.royal-golden-hero',
+    )
+
+    expect(hero.borderTopColor).toBe('rgb(41, 48, 74)')
+    expect(sunshineCss).toContain('grid-template-columns: minmax(0, 61.8fr) minmax(16rem, 38.2fr)')
+    expect(sunshineCss).toContain('[data-theme="royal-gold"]')
+    expect(sunshineCss).toContain('prefers-reduced-motion: reduce')
+  })
+})
+
 /**
  * @brief Define component expectations using resolved theme colors.
  *
