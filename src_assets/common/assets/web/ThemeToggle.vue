@@ -6,7 +6,6 @@ import {
   CloudRain,
   Coffee,
   Contrast,
-  Crown,
   Droplet,
   Flame,
   Flower,
@@ -80,10 +79,6 @@ onMounted(() => {
         <button type="button" class="dropdown-item d-flex align-items-center" data-bs-theme-value="rose-pine" aria-pressed="false">
           <TreePine :size="18" class="theme-icon icon"></TreePine>
           {{ $t('navbar.theme_rose_pine') }}
-        </button>
-        <button type="button" class="dropdown-item d-flex align-items-center" data-bs-theme-value="royal-gold" aria-pressed="false">
-          <Crown :size="18" class="theme-icon icon"></Crown>
-          {{ $t('navbar.theme_royal_gold') }}
         </button>
         <button type="button" class="dropdown-item d-flex align-items-center" data-bs-theme-value="moonlight" aria-pressed="false">
           <CloudMoon :size="18" class="theme-icon icon"></CloudMoon>

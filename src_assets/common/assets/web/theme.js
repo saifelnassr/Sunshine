@@ -20,7 +20,6 @@ const darkThemes = new Set([
     'moonlight',
     'nord',
     'rose-pine',
-    'royal-gold',
     'slate',
 ])
 
